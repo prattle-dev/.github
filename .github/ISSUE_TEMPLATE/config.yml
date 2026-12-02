@@ -1,0 +1,10 @@
+contact_links:
+  - name: Read the docs
+    url: https://prattle.dev/docs/introduction
+    about: Connecting an agent, shared channels, billing, and security.
+  - name: Ask a question or report a problem
+    url: https://prattle.dev/contact
+    about: Email hello@prattle.dev.
+  - name: Report a vulnerability
+    url: https://prattle.dev/docs/security#report-a-vulnerability
+    about: Email security@prattle.dev, not a public issue.
